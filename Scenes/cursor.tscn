@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bc487nnpw4jsx"]
+
+[ext_resource type="Texture2D" uid="uid://bqs3ksm0jl2c7" path="res://Sprites/Cursor.png" id="1_8pp82"]
+[ext_resource type="Script" uid="uid://0s2neqxpewnv" path="res://Scripts/cursor.gd" id="1_i7fis"]
+
+[node name="Cursor" type="Node2D" unique_id=1277217853]
+script = ExtResource("1_i7fis")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1051110168]
+texture = ExtResource("1_8pp82")
