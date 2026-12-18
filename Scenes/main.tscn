@@ -3,6 +3,9 @@
 [ext_resource type="Texture2D" uid="uid://cr4yuoq7fq7sk" path="res://Sprites/Grid.png" id="1_bo1nx"]
 [ext_resource type="Texture2D" uid="uid://ds1riww1wfyqh" path="res://Sprites/Coverage.png" id="2_8gbba"]
 [ext_resource type="PackedScene" uid="uid://bc487nnpw4jsx" path="res://Scenes/cursor.tscn" id="3_8gbba"]
+[ext_resource type="PackedScene" uid="uid://b5vgwo57obmaw" path="res://Scenes/unit.tscn" id="4_jjvhh"]
+[ext_resource type="Script" uid="uid://dco8hnv5wtam7" path="res://Scripts/grid.gd" id="5_kry3j"]
+[ext_resource type="Script" uid="uid://bcvtw2qvv36u4" path="res://Scenes/highlight.gd" id="6_21xkr"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8gbba"]
 texture = ExtResource("1_bo1nx")
@@ -34,5 +37,19 @@ tile_set = SubResource("TileSet_ctrm5")
 tile_map_data = PackedByteArray("AAAVAA0AAAAAAAAAAAAVAAwAAAAAAAAAAAAWAAwAAAAAAAAAAAAWAA0AAAAAAAAAAAASAAwAAAAAAAAAAAATAAwAAAAAAAAAAAATAA0AAAAAAAAAAAASAA0AAAAAAAAAAAA=")
 tile_set = SubResource("TileSet_0gkwm")
 
+[node name="Highlight" type="Node2D" parent="." unique_id=2080486817]
+script = ExtResource("6_21xkr")
+
+[node name="Units" type="Node2D" parent="." unique_id=586176935]
+
+[node name="Unit1" parent="Units" unique_id=2102072433 instance=ExtResource("4_jjvhh")]
+position = Vector2(358, 134)
+
+[node name="Unit2" parent="Units" unique_id=1270294322 instance=ExtResource("4_jjvhh")]
+position = Vector2(437, 164)
+
 [node name="Cursor" parent="." unique_id=1277217853 instance=ExtResource("3_8gbba")]
 position = Vector2(458, 131)
+
+[node name="GridManager" type="Node2D" parent="." unique_id=2063745315]
+script = ExtResource("5_kry3j")
